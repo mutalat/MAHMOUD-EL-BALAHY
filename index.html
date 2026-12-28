@@ -1,0 +1,427 @@
+
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="theme-color" content="#171717">
+
+<title>محمود البلحى | Official Links</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;500;600;700;800&family=Montserrat:wght@500;600;700;800&display=swap" rel="stylesheet">
+
+<style>
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+:root {
+    --gold: #e3c783;
+}
+
+body {
+    min-height: 100vh;
+    font-family: 'Cairo', sans-serif;
+    color: white;
+
+    background:
+        radial-gradient(ellipse at 50% -10%, #8a7447 0%, #51452e 20%, transparent 52%),
+        linear-gradient(145deg, #171717, #252525 50%, #101010);
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    padding: 40px 18px;
+}
+
+.container {
+    width: 100%;
+    max-width: 440px;
+    text-align: center;
+}
+
+/* PROFILE */
+
+.profile {
+    margin-bottom: 35px;
+}
+
+.avatar {
+    width: 145px;
+    height: 145px;
+    margin: auto;
+    padding: 4px;
+    border-radius: 50%;
+
+    background: linear-gradient(
+        135deg,
+        #fff0bd,
+        #bd9146,
+        #fff0bd
+    );
+
+    box-shadow: 0 0 35px #d6b87845;
+}
+
+.avatar img {
+    width: 100%;
+    height: 100%;
+    display: block;
+    border-radius: 50%;
+    object-fit: cover;
+    background: #202020;
+}
+
+.name {
+    margin-top: 20px;
+    font-size: 29px;
+    font-weight: 800;
+    color: #fff;
+    letter-spacing: 0;
+}
+
+.subtitle {
+    margin-top: 5px;
+    color: var(--gold);
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.english-subtitle {
+    margin-top: 7px;
+    color: #aaa;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 9px;
+    letter-spacing: 1.5px;
+}
+
+.gold-line {
+    width: 65px;
+    height: 3px;
+    background: var(--gold);
+    margin: 19px auto 0;
+    border-radius: 10px;
+}
+
+/* SOCIAL LINKS */
+
+.links {
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+}
+
+.link {
+    width: 100%;
+    min-height: 82px;
+
+    display: flex;
+    align-items: center;
+
+    padding: 14px 18px;
+
+    text-decoration: none;
+    color: white;
+
+    background: linear-gradient(
+        110deg,
+        #555b68,
+        #414754
+    );
+
+    border: 1px solid #ffffff55;
+    border-radius: 19px;
+
+    transition: .25s ease;
+    box-shadow: 0 5px 15px #0002;
+}
+
+.link:hover {
+    transform: translateY(-4px);
+    border-color: var(--brand);
+    box-shadow: 0 9px 25px #0005;
+}
+
+/* ICONS */
+
+.icon {
+    width: 55px;
+    height: 55px;
+    min-width: 55px;
+
+    border-radius: 15px;
+
+    display: flex;
+    align-items: center;
+    justify-content: center;
+
+    background: var(--icon-bg);
+    overflow: hidden;
+}
+
+.icon img {
+    display: block;
+    width: 29px;
+    height: 29px;
+    object-fit: contain;
+}
+
+/* TEXT */
+
+.link-text {
+    flex: 1;
+    text-align: left;
+    direction: ltr;
+    margin-left: 16px;
+}
+
+.link-text h2 {
+    font-family: 'Montserrat', sans-serif;
+    font-size: 16px;
+    font-weight: 700;
+}
+
+.link-text p {
+    margin-top: 5px;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 11px;
+    color: #e0e0e0;
+}
+
+.arrow {
+    color: #fff;
+    font-size: 24px;
+    margin-left: 7px;
+}
+
+/* PLATFORM COLORS */
+
+.tiktok {
+    --brand: #fff;
+    --icon-bg: #202124;
+}
+
+.spotify {
+    --brand: #1ed760;
+    --icon-bg: #16b95d;
+}
+
+.soundcloud {
+    --brand: #ff7700;
+    --icon-bg: #ee7929;
+}
+
+.youtube {
+    --brand: #ff0033;
+    --icon-bg: #e51b45;
+}
+
+.anghami {
+    --brand: #28e5ce;
+    --icon-bg: #172c36;
+}
+
+.anghami .icon img {
+    width: 42px;
+    height: 42px;
+}
+
+/* FOOTER */
+
+footer {
+    margin-top: 35px;
+    color: #c5c5c5;
+    font-family: 'Montserrat', sans-serif;
+    font-size: 10px;
+    letter-spacing: 1.5px;
+    line-height: 2;
+}
+
+footer span {
+    color: var(--gold);
+}
+
+/* MOBILE */
+
+@media (max-width: 380px) {
+    .name {
+        font-size: 25px;
+    }
+
+    .avatar {
+        width: 125px;
+        height: 125px;
+    }
+
+    .link {
+        min-height: 74px;
+        padding: 11px;
+    }
+
+    .icon {
+        width: 49px;
+        height: 49px;
+        min-width: 49px;
+    }
+
+    .link-text h2 {
+        font-size: 14px;
+    }
+}
+</style>
+</head>
+
+<body>
+
+<main class="container">
+
+    <!-- ARTIST PROFILE -->
+
+    <header class="profile">
+
+        <div class="avatar">
+            <img
+                src="profile.jpg"
+                alt="محمود البلحى"
+            >
+        </div>
+
+        <h1 class="name">محمود البلحى</h1>
+
+        <p class="subtitle">
+            مطرب وشاعر وملحن
+        </p>
+
+        <p class="english-subtitle">
+            OFFICIAL MUSIC &amp; SOCIAL MEDIA
+        </p>
+
+        <div class="gold-line"></div>
+
+    </header>
+
+    <!-- OFFICIAL LINKS -->
+
+    <section class="links">
+
+        <!-- TIKTOK -->
+
+        <a class="link tiktok"
+           href="https://www.tiktok.com/@m_elbalahy"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="icon">
+                <img
+                    src="https://cdn.simpleicons.org/tiktok/FFFFFF"
+                    alt="TikTok">
+            </div>
+
+            <div class="link-text">
+                <h2>TikTok</h2>
+                <p>@m_elbalahy</p>
+            </div>
+
+            <span class="arrow">↗</span>
+        </a>
+
+        <!-- SPOTIFY -->
+
+        <a class="link spotify"
+           href="https://open.spotify.com/artist/4Z3WVITsLKOvvwK6NesJ5G?si=smsx6hEFQr6hJlQVuP1d1g&utm_source=copy-link"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="icon">
+                <img
+                    src="https://cdn.simpleicons.org/spotify/FFFFFF"
+                    alt="Spotify">
+            </div>
+
+            <div class="link-text">
+                <h2>Spotify</h2>
+                <p>Listen to my music</p>
+            </div>
+
+            <span class="arrow">↗</span>
+        </a>
+
+        <!-- SOUNDCLOUD -->
+
+        <a class="link soundcloud"
+           href="https://on.soundcloud.com/YRYJBwWyRUYgA0Icyb"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="icon">
+                <img
+                    src="https://cdn.simpleicons.org/soundcloud/FFFFFF"
+                    alt="SoundCloud">
+            </div>
+
+            <div class="link-text">
+                <h2>SoundCloud</h2>
+                <p>Listen on SoundCloud</p>
+            </div>
+
+            <span class="arrow">↗</span>
+        </a>
+
+        <!-- YOUTUBE -->
+
+        <a class="link youtube"
+           href="https://youtube.com/channel/UCR7-79GNvHP_Wvih-yJyzRw?si=nK7FsNmC6t96d1ad"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="icon">
+                <img
+                    src="https://cdn.simpleicons.org/youtube/FFFFFF"
+                    alt="YouTube">
+            </div>
+
+            <div class="link-text">
+                <h2>YouTube</h2>
+                <p>Watch my videos</p>
+            </div>
+
+            <span class="arrow">↗</span>
+        </a>
+
+        <!-- ANGHAMI -->
+
+        <a class="link anghami"
+           href="https://open.anghami.com/uuZ0sOIH88b"
+           target="_blank"
+           rel="noopener noreferrer">
+
+            <div class="icon">
+                <img
+                    src="https://upload.wikimedia.org/wikipedia/commons/c/c3/Anghami_Icon.png"
+                    alt="Anghami">
+            </div>
+
+            <div class="link-text">
+                <h2>Anghami</h2>
+                <p>Listen on Anghami</p>
+            </div>
+
+            <span class="arrow">↗</span>
+        </a>
+
+    </section>
+
+    <footer>
+        ALL MY LINKS IN ONE PLACE
+        <br>
+        <span>© MAHMOUD EL BALAHY</span>
+    </footer>
+
+</main>
+
+</body>
+</html>
